@@ -13,7 +13,7 @@ from matplotlib.patches import Patch
 from mpl_toolkits.mplot3d.art3d import Poly3DCollection
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-R = os.path.join(HERE, "kaggle_output_full_s4", "results"); F = os.path.join(HERE, "manuscript", "figures")
+R = os.path.join(HERE, "results"); F = os.path.join(HERE, "figures")
 BLUE, ORANGE, GREEN, GREY, INK, MUTE = "#257de0", "#f47230", "#008a17", "#bdbdbd", "#1f1f1f", "#666666"
 plt.rcParams.update({"font.size": 8.5, "font.family": "DejaVu Sans", "text.color": INK, "axes.labelcolor": INK,
                      "xtick.color": MUTE, "ytick.color": MUTE})

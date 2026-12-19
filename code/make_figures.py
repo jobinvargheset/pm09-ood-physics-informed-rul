@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-R = os.path.join(HERE, "kaggle_output_full_s4", "results"); F = os.path.join(HERE, "manuscript", "figures"); os.makedirs(F, exist_ok=True)
+R = os.path.join(HERE, "results"); F = os.path.join(HERE, "figures"); os.makedirs(F, exist_ok=True)
 BLUE, ORANGE, GREY, INK, MUTE = "#257de0", "#f47230", "#d9d9d9", "#1f1f1f", "#666666"
 plt.rcParams.update({"font.size": 9, "font.family": "DejaVu Sans", "axes.spines.top": False, "axes.spines.right": False,
                      "axes.edgecolor": "#b0b0b0", "xtick.color": MUTE, "ytick.color": INK, "text.color": INK, "axes.labelcolor": INK})

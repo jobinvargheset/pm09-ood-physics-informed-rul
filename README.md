@@ -12,7 +12,7 @@ Physics knowledge can enter a prognostic model through its structure, its inputs
 | Data-driven | LightGBM, CNN, LSTM, Transformer |
 
 ## Main result
-All 12 primary hierarchical Bayesian signed-rank tests (3 families × 2 references × accuracy and loss of accuracy, region of practical equivalence ±5 %, decision at 0.95) were **inconclusive**. The probability that a physics-informed model was better never exceeded 0.40. This does not show that the groups perform equally. Details are in `results/SUMMARY.md` and the tables.
+All 12 primary hierarchical Bayesian tests (baycomp hierarchical model; the analysis plan calls it a signed-rank test) (3 families × 2 references × accuracy and loss of accuracy, region of practical equivalence ±5 %, decision at 0.95) were **inconclusive**. The probability that a physics-informed model was better never exceeded 0.40. This does not show that the groups perform equally. Details are in `results/SUMMARY.md` and the tables.
 
 ## Contents
 | Path | What it is |

@@ -1,0 +1,11 @@
+# packages used by code/pm09.py (Kaggle CPU image, Python 3); versions of the run of record were not recorded except baycomp
+numpy
+pandas
+scipy
+torch
+lightgbm
+h5py
+baycomp==1.0.3   # its Stan file is compiled with CmdStan (cmdstanpy)
+cmdstanpy
+matplotlib
+nbformat  # only for kaggle/make_notebook.py

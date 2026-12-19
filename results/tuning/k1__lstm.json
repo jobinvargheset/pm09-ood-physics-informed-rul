@@ -1,0 +1,171 @@
+{
+ "fold": 1,
+ "method": "lstm",
+ "best": {
+  "layers": 2,
+  "hidden": 32,
+  "lr": 0.001,
+  "wd": 0.0,
+  "dropout": 0.1
+ },
+ "best_val_rmse": 8.888256196642894,
+ "trials": [
+  {
+   "trial": 0,
+   "cfg": {
+    "layers": 1,
+    "hidden": 32,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0
+   },
+   "val_rmse": 9.077676993841495,
+   "epochs": 20,
+   "seconds": 235.6231803894043
+  },
+  {
+   "trial": 1,
+   "cfg": {
+    "layers": 2,
+    "hidden": 32,
+    "lr": 0.0003,
+    "wd": 0.0,
+    "dropout": 0.1
+   },
+   "val_rmse": 9.29359656405444,
+   "epochs": 16,
+   "seconds": 419.80343198776245
+  },
+  {
+   "trial": 2,
+   "cfg": {
+    "layers": 1,
+    "hidden": 32,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.1
+   },
+   "val_rmse": 9.152653976045952,
+   "epochs": 25,
+   "seconds": 305.0726661682129
+  },
+  {
+   "trial": 3,
+   "cfg": {
+    "layers": 1,
+    "hidden": 32,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0
+   },
+   "val_rmse": 9.077676993841495,
+   "epochs": 20,
+   "seconds": 242.46170854568481
+  },
+  {
+   "trial": 4,
+   "cfg": {
+    "layers": 2,
+    "hidden": 64,
+    "lr": 0.003,
+    "wd": 0.0,
+    "dropout": 0.1
+   },
+   "val_rmse": 9.804661495014026,
+   "epochs": 8,
+   "seconds": 567.809818983078
+  },
+  {
+   "trial": 5,
+   "cfg": {
+    "layers": 2,
+    "hidden": 32,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.1
+   },
+   "val_rmse": 8.888256196642894,
+   "epochs": 16,
+   "seconds": 391.36242413520813
+  },
+  {
+   "trial": 6,
+   "cfg": {
+    "layers": 1,
+    "hidden": 128,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.927704310072276,
+   "epochs": 16,
+   "seconds": 1253.2392871379852
+  },
+  {
+   "trial": 7,
+   "cfg": {
+    "layers": 1,
+    "hidden": 32,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.0
+   },
+   "val_rmse": 9.152653976045952,
+   "epochs": 25,
+   "seconds": 308.93106150627136
+  },
+  {
+   "trial": 8,
+   "cfg": {
+    "layers": 1,
+    "hidden": 64,
+    "lr": 0.0003,
+    "wd": 0.0,
+    "dropout": 0.1
+   },
+   "val_rmse": 11.068719217517154,
+   "epochs": 10,
+   "seconds": 342.04638409614563
+  },
+  {
+   "trial": 9,
+   "cfg": {
+    "layers": 1,
+    "hidden": 128,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.927704310072276,
+   "epochs": 16,
+   "seconds": 1272.111801624298
+  },
+  {
+   "trial": 10,
+   "cfg": {
+    "layers": 1,
+    "hidden": 128,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.1
+   },
+   "val_rmse": 9.003654332894897,
+   "epochs": 16,
+   "seconds": 1283.7962033748627
+  },
+  {
+   "trial": 11,
+   "cfg": {
+    "layers": 1,
+    "hidden": 32,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1
+   },
+   "val_rmse": 9.077676993841495,
+   "epochs": 20,
+   "seconds": 242.8535783290863
+  }
+ ],
+ "seconds": 6865.111546278
+}

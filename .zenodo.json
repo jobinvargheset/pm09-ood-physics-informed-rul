@@ -1,0 +1,24 @@
+{
+  "upload_type": "software",
+  "title": "Code for: Does encoded physical knowledge make remaining-useful-life prediction more reliable on unseen flight classes? A pre-specified stress test on N-CMAPSS",
+  "description": "Code, pre-specified analysis plan, log of deviations, per-run predictions and result tables of a stress test of physics-informed remaining-useful-life models on N-CMAPSS. Ninety-nine engines from nine sub-datasets were pooled and each of three flight classes (short, medium, long) was held out in turn, with a size-matched in-distribution control scored on the same test engines. Three physics-informed families (a hybrid with a neural surrogate and an unscented Kalman filter, similarity-law corrected inputs, and a deep hidden physics model) were compared with LightGBM, a CNN, an LSTM and a Transformer under one tuning budget and ten seeds (510 runs), using hierarchical Bayesian signed-rank tests. No data are included; the code reads the public N-CMAPSS files from Kaggle and checks their SHA-256 sums.",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "remaining useful life",
+    "physics-informed machine learning",
+    "hybrid prognostics",
+    "domain generalisation",
+    "turbofan engines",
+    "N-CMAPSS",
+    "knowledge encoding"
+  ],
+  "language": "eng"
+}

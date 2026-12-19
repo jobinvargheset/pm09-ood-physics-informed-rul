@@ -1,0 +1,236 @@
+{
+ "fold": 2,
+ "method": "deephpm",
+ "best": {
+  "n_layers": 4,
+  "filters": 30,
+  "kernel": 10,
+  "dense": 100,
+  "lr": 0.0003,
+  "wd": 0.0,
+  "dropout": 0.1,
+  "zdim": 4,
+  "hid": 32,
+  "lam": 0.1
+ },
+ "best_val_rmse": 8.354112098424906,
+ "trials": [
+  {
+   "trial": 0,
+   "cfg": {
+    "n_layers": 4,
+    "filters": 30,
+    "kernel": 10,
+    "dense": 100,
+    "lr": 0.0003,
+    "wd": 0.0,
+    "dropout": 0.1,
+    "zdim": 4,
+    "hid": 32,
+    "lam": 0.1
+   },
+   "val_rmse": 8.354112098424906,
+   "epochs": 30,
+   "seconds": 790.9477894306183
+  },
+  {
+   "trial": 1,
+   "cfg": {
+    "n_layers": 2,
+    "filters": 30,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "zdim": 2,
+    "hid": 32,
+    "lam": 1.0
+   },
+   "val_rmse": 12.004740543742642,
+   "epochs": 12,
+   "seconds": 72.2095320224762
+  },
+  {
+   "trial": 2,
+   "cfg": {
+    "n_layers": 4,
+    "filters": 10,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "zdim": 8,
+    "hid": 32,
+    "lam": 0.1
+   },
+   "val_rmse": 12.20659351756806,
+   "epochs": 12,
+   "seconds": 87.56188297271729
+  },
+  {
+   "trial": 3,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 30,
+    "kernel": 10,
+    "dense": 50,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "zdim": 4,
+    "hid": 32,
+    "lam": 1.0
+   },
+   "val_rmse": 11.937826553202804,
+   "epochs": 12,
+   "seconds": 216.37645268440247
+  },
+  {
+   "trial": 4,
+   "cfg": {
+    "n_layers": 2,
+    "filters": 30,
+    "kernel": 10,
+    "dense": 50,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.0,
+    "zdim": 8,
+    "hid": 64,
+    "lam": 1.0
+   },
+   "val_rmse": 8.799918330728955,
+   "epochs": 25,
+   "seconds": 250.8016939163208
+  },
+  {
+   "trial": 5,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 30,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "zdim": 2,
+    "hid": 32,
+    "lam": 1.0
+   },
+   "val_rmse": 11.942032175311025,
+   "epochs": 12,
+   "seconds": 115.6280608177185
+  },
+  {
+   "trial": 6,
+   "cfg": {
+    "n_layers": 2,
+    "filters": 20,
+    "kernel": 10,
+    "dense": 100,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.0,
+    "zdim": 8,
+    "hid": 64,
+    "lam": 0.01
+   },
+   "val_rmse": 8.50691041140898,
+   "epochs": 30,
+   "seconds": 255.75845670700073
+  },
+  {
+   "trial": 7,
+   "cfg": {
+    "n_layers": 4,
+    "filters": 10,
+    "kernel": 5,
+    "dense": 50,
+    "lr": 0.0003,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "zdim": 8,
+    "hid": 64,
+    "lam": 0.01
+   },
+   "val_rmse": 12.513059145452432,
+   "epochs": 9,
+   "seconds": 65.06987881660461
+  },
+  {
+   "trial": 8,
+   "cfg": {
+    "n_layers": 2,
+    "filters": 10,
+    "kernel": 10,
+    "dense": 50,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "zdim": 2,
+    "hid": 32,
+    "lam": 0.01
+   },
+   "val_rmse": 10.407367659584136,
+   "epochs": 17,
+   "seconds": 108.77495121955872
+  },
+  {
+   "trial": 9,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 10,
+    "kernel": 10,
+    "dense": 50,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.0,
+    "zdim": 2,
+    "hid": 64,
+    "lam": 0.1
+   },
+   "val_rmse": 8.355547901191002,
+   "epochs": 30,
+   "seconds": 256.67533659935
+  },
+  {
+   "trial": 10,
+   "cfg": {
+    "n_layers": 2,
+    "filters": 10,
+    "kernel": 10,
+    "dense": 100,
+    "lr": 0.003,
+    "wd": 0.0,
+    "dropout": 0.0,
+    "zdim": 2,
+    "hid": 32,
+    "lam": 1.0
+   },
+   "val_rmse": 8.751502959286903,
+   "epochs": 30,
+   "seconds": 188.20088696479797
+  },
+  {
+   "trial": 11,
+   "cfg": {
+    "n_layers": 4,
+    "filters": 30,
+    "kernel": 10,
+    "dense": 50,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "zdim": 8,
+    "hid": 32,
+    "lam": 0.1
+   },
+   "val_rmse": 12.164170974347988,
+   "epochs": 12,
+   "seconds": 316.2701723575592
+  }
+ ],
+ "seconds": 2724.2750945091248
+}

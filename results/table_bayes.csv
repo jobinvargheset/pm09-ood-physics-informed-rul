@@ -1,0 +1,61 @@
+contrast,outcome,rope,blocks,seeds,mean_score,p_piml_better,p_rope,p_baseline_better,converged,test,decision,primary
+hybrid vs B*,H1 OOD RMSE,0.05,23,10,0.15250122719874737,0.072455,0.16078,0.766765,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 39123, div 0.00 %)",inconclusive,True
+hybrid vs B*,H1 OOD RMSE,0.02,23,10,0.15250122719874737,0.112165,0.02104,0.866795,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 39123, div 0.00 %)",inconclusive,False
+hybrid vs B*,H2 gap G,0.05,23,10,0.0503069953866828,0.008745,0.40703,0.584225,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 50000, div 0.00 %)",inconclusive,True
+hybrid vs B*,H2 gap G,0.02,23,10,0.0503069953866828,0.0403,0.06842,0.89128,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 50000, div 0.00 %)",inconclusive,False
+pifeat vs B*,H1 OOD RMSE,0.05,23,10,0.08200949484506254,0.00092,0.65986,0.33922,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 44264, div 0.00 %)",inconclusive,True
+pifeat vs B*,H1 OOD RMSE,0.02,23,10,0.08200949484506254,0.01861,0.136175,0.845215,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 44264, div 0.00 %)",inconclusive,False
+pifeat vs B*,H2 gap G,0.05,23,10,0.03554180162408717,0.002815,0.58228,0.414905,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 55841, div 0.00 %)",inconclusive,True
+pifeat vs B*,H2 gap G,0.02,23,10,0.03554180162408717,0.027865,0.1001,0.872035,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 55841, div 0.00 %)",inconclusive,False
+deephpm vs B*,H1 OOD RMSE,0.05,23,10,0.1563564204526584,0.0208,0.16712,0.81208,True,"hierarchical (cmdstanpy A1; R-hat 1.001, ESS 7447, div 0.08 %)",inconclusive,True
+deephpm vs B*,H1 OOD RMSE,0.02,23,10,0.1563564204526584,0.043725,0.009935,0.94634,True,"hierarchical (cmdstanpy A1; R-hat 1.001, ESS 7447, div 0.08 %)",inconclusive,False
+deephpm vs B*,H2 gap G,0.05,23,10,0.020074552717315508,0.071545,0.88063,0.047825,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 49962, div 0.00 %)",inconclusive,True
+deephpm vs B*,H2 gap G,0.02,23,10,0.020074552717315508,0.40421,0.30223,0.29356,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 49962, div 0.00 %)",inconclusive,False
+hybrid_oracle vs B*,H1 OOD RMSE,0.05,23,10,0.12989856949955342,0.189065,0.008905,0.80203,True,"hierarchical (cmdstanpy A0; R-hat 1.000, ESS 68543, div 0.00 %)",inconclusive,False
+hybrid_oracle vs B*,H1 OOD RMSE,0.02,23,10,0.12989856949955342,0.192465,6.5e-05,0.80747,True,"hierarchical (cmdstanpy A0; R-hat 1.000, ESS 68543, div 0.00 %)",inconclusive,False
+hybrid_oracle vs B*,H2 gap G,0.05,23,10,0.0592316829625908,0.00143,0.18311,0.81546,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 50808, div 0.00 %)",inconclusive,False
+hybrid_oracle vs B*,H2 gap G,0.02,23,10,0.0592316829625908,0.0081,0.01946,0.97244,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 50808, div 0.00 %)",baseline better,False
+hybrid_strict vs B*,H1 OOD RMSE,0.05,23,10,0.07876816919314024,0.29269,0.25169,0.45562,True,"hierarchical (cmdstanpy A1; R-hat 1.000, ESS 5541, div 0.03 %)",inconclusive,False
+hybrid_strict vs B*,H1 OOD RMSE,0.02,23,10,0.07876816919314024,0.42145,0.028125,0.550425,True,"hierarchical (cmdstanpy A1; R-hat 1.000, ESS 5541, div 0.03 %)",inconclusive,False
+hybrid_strict vs B*,H2 gap G,0.05,23,10,-0.004502874896579743,0.129745,0.54003,0.330225,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 54266, div 0.00 %)",inconclusive,False
+hybrid_strict vs B*,H2 gap G,0.02,23,10,-0.004502874896579743,0.261285,0.07797,0.660745,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 54266, div 0.00 %)",inconclusive,False
+hybrid vs cnn,H1 OOD RMSE,0.05,23,10,0.08923948442942489,0.398725,0.090755,0.51052,True,"hierarchical (cmdstanpy A1; R-hat 1.000, ESS 8840, div 0.02 %)",inconclusive,True
+hybrid vs cnn,H1 OOD RMSE,0.02,23,10,0.08923948442942489,0.445055,0.00711,0.547835,True,"hierarchical (cmdstanpy A1; R-hat 1.000, ESS 8840, div 0.02 %)",inconclusive,False
+hybrid vs cnn,H2 gap G,0.05,23,10,0.019179178576072983,0.101115,0.4658,0.433085,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 52378, div 0.00 %)",inconclusive,True
+hybrid vs cnn,H2 gap G,0.02,23,10,0.019179178576072983,0.220595,0.092885,0.68652,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 52378, div 0.00 %)",inconclusive,False
+pifeat vs cnn,H1 OOD RMSE,0.05,23,10,0.011003406046947745,0.019675,0.893515,0.08681,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 52727, div 0.00 %)",inconclusive,True
+pifeat vs cnn,H1 OOD RMSE,0.02,23,10,0.011003406046947745,0.190705,0.36259,0.446705,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 52727, div 0.00 %)",inconclusive,False
+pifeat vs cnn,H2 gap G,0.05,23,10,0.0044139848134773394,0.128465,0.83822,0.033315,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 52351, div 0.00 %)",inconclusive,True
+pifeat vs cnn,H2 gap G,0.02,23,10,0.0044139848134773394,0.51313,0.27647,0.2104,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 52351, div 0.00 %)",inconclusive,False
+deephpm vs cnn,H1 OOD RMSE,0.05,23,10,0.06626022830921932,0.02386,0.75629,0.21985,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 49542, div 0.00 %)",inconclusive,True
+deephpm vs cnn,H1 OOD RMSE,0.02,23,10,0.06626022830921932,0.179,0.164885,0.656115,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 49542, div 0.00 %)",inconclusive,False
+deephpm vs cnn,H2 gap G,0.05,23,10,-0.011053264093294312,0.043845,0.91009,0.046065,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 40263, div 0.00 %)",inconclusive,True
+deephpm vs cnn,H2 gap G,0.02,23,10,-0.011053264093294312,0.295335,0.362805,0.34186,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 40263, div 0.00 %)",inconclusive,False
+hybrid_oracle vs cnn,H1 OOD RMSE,0.05,23,10,0.07055742647710117,0.52251,0.03087,0.44662,True,"hierarchical (cmdstanpy A1; R-hat 1.000, ESS 32379, div 0.00 %)",inconclusive,False
+hybrid_oracle vs cnn,H1 OOD RMSE,0.02,23,10,0.07055742647710117,0.539805,0.000915,0.45928,True,"hierarchical (cmdstanpy A1; R-hat 1.000, ESS 32379, div 0.00 %)",inconclusive,False
+hybrid_oracle vs cnn,H2 gap G,0.05,23,10,0.028103866151980978,0.017315,0.480725,0.50196,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 50483, div 0.00 %)",inconclusive,False
+hybrid_oracle vs cnn,H2 gap G,0.02,23,10,0.028103866151980978,0.075415,0.0934,0.831185,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 50483, div 0.00 %)",inconclusive,False
+hybrid_strict vs cnn,H1 OOD RMSE,0.05,23,10,0.02008753980635077,0.629765,0.10816,0.262075,True,"hierarchical (cmdstanpy A1; R-hat 1.001, ESS 4015, div 0.03 %)",inconclusive,False
+hybrid_strict vs cnn,H1 OOD RMSE,0.02,23,10,0.02008753980635077,0.70432,0.00856,0.28712,True,"hierarchical (cmdstanpy A1; R-hat 1.001, ESS 4015, div 0.03 %)",inconclusive,False
+hybrid_strict vs cnn,H2 gap G,0.05,23,10,-0.03563069170718958,0.277905,0.583915,0.13818,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 49055, div 0.00 %)",inconclusive,False
+hybrid_strict vs cnn,H2 gap G,0.02,23,10,-0.03563069170718958,0.53411,0.13463,0.33126,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 49055, div 0.00 %)",inconclusive,False
+hybrid vs B*_by_test,H1 OOD RMSE,0.05,23,10,0.1641643234194769,0.02549,0.012875,0.961635,True,"hierarchical (cmdstanpy A0; R-hat 1.000, ESS 8239, div 0.04 %)",baseline better,False
+hybrid vs B*_by_test,H1 OOD RMSE,0.02,23,10,0.1641643234194769,0.02854,0.0001,0.97136,True,"hierarchical (cmdstanpy A0; R-hat 1.000, ESS 8239, div 0.04 %)",baseline better,False
+hybrid vs B*_by_test,H2 gap G,0.05,23,10,0.04373084535120076,0.00627,0.317815,0.675915,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 53472, div 0.00 %)",inconclusive,False
+hybrid vs B*_by_test,H2 gap G,0.02,23,10,0.04373084535120076,0.02743,0.046405,0.926165,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 53472, div 0.00 %)",inconclusive,False
+pifeat vs B*_by_test,H1 OOD RMSE,0.05,23,10,0.09231076869417182,0.000775,0.564225,0.435,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 39897, div 0.00 %)",inconclusive,False
+pifeat vs B*_by_test,H1 OOD RMSE,0.02,23,10,0.09231076869417182,0.01346,0.10854,0.878,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 39897, div 0.00 %)",inconclusive,False
+pifeat vs B*_by_test,H2 gap G,0.05,23,10,0.028965651588605108,0.00386,0.67343,0.32271,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 58548, div 0.00 %)",inconclusive,False
+pifeat vs B*_by_test,H2 gap G,0.02,23,10,0.028965651588605108,0.04404,0.143915,0.812045,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 58548, div 0.00 %)",inconclusive,False
+deephpm vs B*_by_test,H1 OOD RMSE,0.05,23,10,0.17285100155146094,0.004,0.28287,0.71313,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 43707, div 0.00 %)",inconclusive,False
+deephpm vs B*_by_test,H1 OOD RMSE,0.02,23,10,0.17285100155146094,0.017625,0.03102,0.951355,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 43707, div 0.00 %)",baseline better,False
+deephpm vs B*_by_test,H2 gap G,0.05,23,10,0.013498402681833463,0.00396,0.914255,0.081785,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 57027, div 0.00 %)",inconclusive,False
+deephpm vs B*_by_test,H2 gap G,0.02,23,10,0.013498402681833463,0.074025,0.36341,0.562565,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 57027, div 0.00 %)",inconclusive,False
+hybrid_oracle vs B*_by_test,H1 OOD RMSE,0.05,23,10,0.14558373545699238,0.15872,0.011605,0.829675,True,"hierarchical (cmdstanpy A0; R-hat 1.000, ESS 27390, div 0.06 %)",inconclusive,False
+hybrid_oracle vs B*_by_test,H1 OOD RMSE,0.02,23,10,0.14558373545699238,0.162915,0.000205,0.83688,True,"hierarchical (cmdstanpy A0; R-hat 1.000, ESS 27390, div 0.06 %)",inconclusive,False
+hybrid_oracle vs B*_by_test,H2 gap G,0.05,23,10,0.05265553292710874,0.002935,0.16613,0.830935,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 44916, div 0.00 %)",inconclusive,False
+hybrid_oracle vs B*_by_test,H2 gap G,0.02,23,10,0.05265553292710874,0.01114,0.015245,0.973615,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 44916, div 0.00 %)",baseline better,False
+hybrid_strict vs B*_by_test,H1 OOD RMSE,0.05,23,10,0.091512622165219,0.224895,0.074855,0.70025,True,"hierarchical (cmdstanpy A0; R-hat 1.000, ESS 38417, div 0.02 %)",inconclusive,False
+hybrid_strict vs B*_by_test,H1 OOD RMSE,0.02,23,10,0.091512622165219,0.260305,0.00058,0.739115,True,"hierarchical (cmdstanpy A0; R-hat 1.000, ESS 38417, div 0.02 %)",inconclusive,False
+hybrid_strict vs B*_by_test,H2 gap G,0.05,23,10,-0.011079024932061797,0.160925,0.62904,0.210035,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 49528, div 0.00 %)",inconclusive,False
+hybrid_strict vs B*_by_test,H2 gap G,0.02,23,10,-0.011079024932061797,0.36664,0.147265,0.486095,True,"hierarchical (cmdstanpy A2; R-hat 1.000, ESS 49528, div 0.00 %)",inconclusive,False

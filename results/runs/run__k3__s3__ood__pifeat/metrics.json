@@ -1,0 +1,69 @@
+{
+ "id": "run__k3__s3__ood__pifeat",
+ "fold": 3,
+ "seed": 3,
+ "half": "A",
+ "cond": "ood",
+ "method": "pifeat",
+ "val_rmse": 12.747654419063693,
+ "epochs": 17,
+ "train_seconds": 97.56952667236328,
+ "n_train_units": 51,
+ "n_val_units": 9,
+ "calib": null,
+ "retried_half_lr": false,
+ "rmse": 15.077880551350026,
+ "mae": 12.198040049824794,
+ "nasa": 3.928534169515292,
+ "rmse_late": 14.572612232598441,
+ "ph": 0.08773069083690643,
+ "n_test_cycles": 1421,
+ "n_test_units": 20,
+ "blocks": {
+  "DS01": {
+   "rmse": 4.604642997071603,
+   "units": 2,
+   "cycles": 157
+  },
+  "DS02": {
+   "rmse": 7.374213343858153,
+   "units": 3,
+   "cycles": 242
+  },
+  "DS03": {
+   "rmse": 14.318868897762473,
+   "units": 3,
+   "cycles": 196
+  },
+  "DS04": {
+   "rmse": 13.517661006787069,
+   "units": 2,
+   "cycles": 183
+  },
+  "DS05": {
+   "rmse": 8.621963952248471,
+   "units": 2,
+   "cycles": 147
+  },
+  "DS06": {
+   "rmse": 11.39345063095316,
+   "units": 1,
+   "cycles": 68
+  },
+  "DS07": {
+   "rmse": 11.648057784819338,
+   "units": 2,
+   "cycles": 170
+  },
+  "DS08a": {
+   "rmse": 25.268979898478428,
+   "units": 2,
+   "cycles": 107
+  },
+  "DS08c": {
+   "rmse": 28.40091319982359,
+   "units": 3,
+   "cycles": 151
+  }
+ }
+}

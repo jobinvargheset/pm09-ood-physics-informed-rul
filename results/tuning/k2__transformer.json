@@ -1,0 +1,184 @@
+{
+ "fold": 2,
+ "method": "transformer",
+ "best": {
+  "d": 32,
+  "layers": 2,
+  "heads": 2,
+  "lr": 0.0003,
+  "wd": 0.0001,
+  "dropout": 0.0
+ },
+ "best_val_rmse": 8.120109489476562,
+ "trials": [
+  {
+   "trial": 0,
+   "cfg": {
+    "d": 32,
+    "layers": 2,
+    "heads": 2,
+    "lr": 0.003,
+    "wd": 0.0,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.4874857288651,
+   "epochs": 21,
+   "seconds": 795.5994238853455
+  },
+  {
+   "trial": 1,
+   "cfg": {
+    "d": 32,
+    "layers": 2,
+    "heads": 4,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1
+   },
+   "val_rmse": 8.179461753329123,
+   "epochs": 30,
+   "seconds": 2818.044413328171
+  },
+  {
+   "trial": 2,
+   "cfg": {
+    "d": 32,
+    "layers": 2,
+    "heads": 2,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.1
+   },
+   "val_rmse": 8.397238931525331,
+   "epochs": 19,
+   "seconds": 1258.013988018036
+  },
+  {
+   "trial": 3,
+   "cfg": {
+    "d": 64,
+    "layers": 1,
+    "heads": 2,
+    "lr": 0.0003,
+    "wd": 0.0001,
+    "dropout": 0.1
+   },
+   "val_rmse": 8.324138980118969,
+   "epochs": 30,
+   "seconds": 1900.931307554245
+  },
+  {
+   "trial": 4,
+   "cfg": {
+    "d": 64,
+    "layers": 1,
+    "heads": 4,
+    "lr": 0.0003,
+    "wd": 0.0,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.603083847916663,
+   "epochs": 26,
+   "seconds": 1169.823235988617
+  },
+  {
+   "trial": 5,
+   "cfg": {
+    "d": 32,
+    "layers": 2,
+    "heads": 4,
+    "lr": 0.003,
+    "wd": 0.0,
+    "dropout": 0.1
+   },
+   "val_rmse": 8.137595529889548,
+   "epochs": 29,
+   "seconds": 2633.0139644145966
+  },
+  {
+   "trial": 6,
+   "cfg": {
+    "d": 32,
+    "layers": 1,
+    "heads": 4,
+    "lr": 0.0003,
+    "wd": 0.0001,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.368233934517411,
+   "epochs": 30,
+   "seconds": 751.271454334259
+  },
+  {
+   "trial": 7,
+   "cfg": {
+    "d": 64,
+    "layers": 2,
+    "heads": 4,
+    "lr": 0.0003,
+    "wd": 0.0,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.490420771198673,
+   "epochs": 22,
+   "seconds": 1908.605093240738
+  },
+  {
+   "trial": 8,
+   "cfg": {
+    "d": 32,
+    "layers": 2,
+    "heads": 4,
+    "lr": 0.003,
+    "wd": 0.0,
+    "dropout": 0.1
+   },
+   "val_rmse": 8.137595529889548,
+   "epochs": 29,
+   "seconds": 2604.9144291877747
+  },
+  {
+   "trial": 9,
+   "cfg": {
+    "d": 32,
+    "layers": 2,
+    "heads": 2,
+    "lr": 0.0003,
+    "wd": 0.0001,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.120109489476562,
+   "epochs": 30,
+   "seconds": 1097.1805021762848
+  },
+  {
+   "trial": 10,
+   "cfg": {
+    "d": 64,
+    "layers": 1,
+    "heads": 4,
+    "lr": 0.003,
+    "wd": 0.0,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.444008685613676,
+   "epochs": 15,
+   "seconds": 662.1693468093872
+  },
+  {
+   "trial": 11,
+   "cfg": {
+    "d": 32,
+    "layers": 2,
+    "heads": 2,
+    "lr": 0.0003,
+    "wd": 0.0001,
+    "dropout": 0.1
+   },
+   "val_rmse": 8.195712146957192,
+   "epochs": 30,
+   "seconds": 1916.0714251995087
+  }
+ ],
+ "seconds": 19515.638584136963
+}

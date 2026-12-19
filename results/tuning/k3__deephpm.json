@@ -1,0 +1,236 @@
+{
+ "fold": 3,
+ "method": "deephpm",
+ "best": {
+  "n_layers": 3,
+  "filters": 20,
+  "kernel": 5,
+  "dense": 100,
+  "lr": 0.0003,
+  "wd": 0.0,
+  "dropout": 0.0,
+  "zdim": 8,
+  "hid": 64,
+  "lam": 1.0
+ },
+ "best_val_rmse": 6.0223900162368444,
+ "trials": [
+  {
+   "trial": 0,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 30,
+    "kernel": 10,
+    "dense": 50,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "zdim": 2,
+    "hid": 64,
+    "lam": 1.0
+   },
+   "val_rmse": 9.411099817844983,
+   "epochs": 9,
+   "seconds": 163.1554033756256
+  },
+  {
+   "trial": 1,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 30,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.0,
+    "zdim": 2,
+    "hid": 64,
+    "lam": 0.01
+   },
+   "val_rmse": 6.193159116791836,
+   "epochs": 20,
+   "seconds": 191.04377341270447
+  },
+  {
+   "trial": 2,
+   "cfg": {
+    "n_layers": 2,
+    "filters": 10,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.1,
+    "zdim": 8,
+    "hid": 64,
+    "lam": 1.0
+   },
+   "val_rmse": 6.537523660875288,
+   "epochs": 19,
+   "seconds": 90.15732789039612
+  },
+  {
+   "trial": 3,
+   "cfg": {
+    "n_layers": 4,
+    "filters": 20,
+    "kernel": 5,
+    "dense": 50,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.1,
+    "zdim": 2,
+    "hid": 64,
+    "lam": 0.1
+   },
+   "val_rmse": 6.100637219363493,
+   "epochs": 20,
+   "seconds": 196.1378412246704
+  },
+  {
+   "trial": 4,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 30,
+    "kernel": 10,
+    "dense": 100,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "zdim": 8,
+    "hid": 32,
+    "lam": 0.01
+   },
+   "val_rmse": 6.235209026195228,
+   "epochs": 24,
+   "seconds": 421.5469410419464
+  },
+  {
+   "trial": 5,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 30,
+    "kernel": 10,
+    "dense": 50,
+    "lr": 0.003,
+    "wd": 0.0,
+    "dropout": 0.1,
+    "zdim": 2,
+    "hid": 64,
+    "lam": 1.0
+   },
+   "val_rmse": 9.164771208460005,
+   "epochs": 11,
+   "seconds": 200.94840359687805
+  },
+  {
+   "trial": 6,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 20,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.0003,
+    "wd": 0.0,
+    "dropout": 0.0,
+    "zdim": 8,
+    "hid": 64,
+    "lam": 1.0
+   },
+   "val_rmse": 6.0223900162368444,
+   "epochs": 19,
+   "seconds": 145.8167645931244
+  },
+  {
+   "trial": 7,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 30,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "zdim": 2,
+    "hid": 64,
+    "lam": 0.1
+   },
+   "val_rmse": 6.214837540122462,
+   "epochs": 20,
+   "seconds": 195.40537691116333
+  },
+  {
+   "trial": 8,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 20,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.0003,
+    "wd": 0.0,
+    "dropout": 0.1,
+    "zdim": 2,
+    "hid": 32,
+    "lam": 1.0
+   },
+   "val_rmse": 6.3692697896829245,
+   "epochs": 19,
+   "seconds": 142.09992837905884
+  },
+  {
+   "trial": 9,
+   "cfg": {
+    "n_layers": 2,
+    "filters": 30,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.003,
+    "wd": 0.0,
+    "dropout": 0.1,
+    "zdim": 8,
+    "hid": 64,
+    "lam": 0.01
+   },
+   "val_rmse": 6.629364376248741,
+   "epochs": 8,
+   "seconds": 49.98430013656616
+  },
+  {
+   "trial": 10,
+   "cfg": {
+    "n_layers": 2,
+    "filters": 30,
+    "kernel": 10,
+    "dense": 100,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.1,
+    "zdim": 8,
+    "hid": 64,
+    "lam": 0.1
+   },
+   "val_rmse": 6.032142199345996,
+   "epochs": 20,
+   "seconds": 201.42163228988647
+  },
+  {
+   "trial": 11,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 10,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.003,
+    "wd": 0.0,
+    "dropout": 0.1,
+    "zdim": 2,
+    "hid": 64,
+    "lam": 0.01
+   },
+   "val_rmse": 9.195658655480937,
+   "epochs": 11,
+   "seconds": 66.53071594238281
+  }
+ ],
+ "seconds": 2064.248408794403
+}

@@ -1,0 +1,197 @@
+{
+ "fold": 2,
+ "method": "pifeat",
+ "best": {
+  "n_layers": 4,
+  "filters": 20,
+  "kernel": 5,
+  "dense": 100,
+  "lr": 0.001,
+  "wd": 0.0001,
+  "dropout": 0.0
+ },
+ "best_val_rmse": 8.04004848570944,
+ "trials": [
+  {
+   "trial": 0,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 20,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.303763507670823,
+   "epochs": 21,
+   "seconds": 140.74394917488098
+  },
+  {
+   "trial": 1,
+   "cfg": {
+    "n_layers": 2,
+    "filters": 10,
+    "kernel": 10,
+    "dense": 50,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1
+   },
+   "val_rmse": 8.79118425086736,
+   "epochs": 17,
+   "seconds": 89.98519945144653
+  },
+  {
+   "trial": 2,
+   "cfg": {
+    "n_layers": 4,
+    "filters": 20,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.0003,
+    "wd": 0.0,
+    "dropout": 0.1
+   },
+   "val_rmse": 8.74126900111002,
+   "epochs": 17,
+   "seconds": 150.2814371585846
+  },
+  {
+   "trial": 3,
+   "cfg": {
+    "n_layers": 4,
+    "filters": 10,
+    "kernel": 10,
+    "dense": 50,
+    "lr": 0.003,
+    "wd": 0.0,
+    "dropout": 0.1
+   },
+   "val_rmse": 8.559232912053233,
+   "epochs": 20,
+   "seconds": 195.15185022354126
+  },
+  {
+   "trial": 4,
+   "cfg": {
+    "n_layers": 2,
+    "filters": 20,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.1
+   },
+   "val_rmse": 8.81566543056973,
+   "epochs": 17,
+   "seconds": 76.86411905288696
+  },
+  {
+   "trial": 5,
+   "cfg": {
+    "n_layers": 2,
+    "filters": 10,
+    "kernel": 10,
+    "dense": 100,
+    "lr": 0.001,
+    "wd": 0.0,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.361779046347046,
+   "epochs": 25,
+   "seconds": 135.39752578735352
+  },
+  {
+   "trial": 6,
+   "cfg": {
+    "n_layers": 4,
+    "filters": 20,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.04004848570944,
+   "epochs": 21,
+   "seconds": 186.9446623325348
+  },
+  {
+   "trial": 7,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 30,
+    "kernel": 5,
+    "dense": 50,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.275521091517101,
+   "epochs": 21,
+   "seconds": 181.21974682807922
+  },
+  {
+   "trial": 8,
+   "cfg": {
+    "n_layers": 4,
+    "filters": 10,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1
+   },
+   "val_rmse": 12.664435285632853,
+   "epochs": 22,
+   "seconds": 137.96599912643433
+  },
+  {
+   "trial": 9,
+   "cfg": {
+    "n_layers": 4,
+    "filters": 10,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.0003,
+    "wd": 0.0001,
+    "dropout": 0.1
+   },
+   "val_rmse": 14.074194172047763,
+   "epochs": 9,
+   "seconds": 55.836997747421265
+  },
+  {
+   "trial": 10,
+   "cfg": {
+    "n_layers": 4,
+    "filters": 20,
+    "kernel": 5,
+    "dense": 50,
+    "lr": 0.0003,
+    "wd": 0.0,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.319416946053595,
+   "epochs": 25,
+   "seconds": 220.82504105567932
+  },
+  {
+   "trial": 11,
+   "cfg": {
+    "n_layers": 3,
+    "filters": 20,
+    "kernel": 5,
+    "dense": 100,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.0
+   },
+   "val_rmse": 8.181144351260889,
+   "epochs": 21,
+   "seconds": 139.30807209014893
+  }
+ ],
+ "seconds": 1710.5246000289917
+}

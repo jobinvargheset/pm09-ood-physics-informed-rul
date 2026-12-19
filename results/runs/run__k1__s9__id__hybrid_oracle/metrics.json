@@ -1,0 +1,54 @@
+{
+ "id": "run__k1__s9__id__hybrid_oracle",
+ "fold": 1,
+ "seed": 9,
+ "half": "B",
+ "cond": "id",
+ "method": "hybrid_oracle",
+ "val_rmse": 5.689517097974002,
+ "epochs": 21,
+ "train_seconds": 208.18215942382812,
+ "n_train_units": 61,
+ "n_val_units": 11,
+ "calib": null,
+ "retried_half_lr": false,
+ "rmse": 9.589318743024899,
+ "mae": 7.254140804236904,
+ "nasa": 1.1036779683453746,
+ "rmse_late": 4.286146660365527,
+ "ph": 0.46088534593582153,
+ "n_test_cycles": 1111,
+ "n_test_units": 13,
+ "blocks": {
+  "DS01": {
+   "rmse": 8.084549092042415,
+   "units": 2,
+   "cycles": 175
+  },
+  "DS03": {
+   "rmse": 5.151877801035338,
+   "units": 3,
+   "cycles": 249
+  },
+  "DS05": {
+   "rmse": 13.418711218775757,
+   "units": 2,
+   "cycles": 191
+  },
+  "DS06": {
+   "rmse": 14.593510980680714,
+   "units": 2,
+   "cycles": 190
+  },
+  "DS07": {
+   "rmse": 4.550391592672842,
+   "units": 2,
+   "cycles": 162
+  },
+  "DS08a": {
+   "rmse": 6.403416951702248,
+   "units": 2,
+   "cycles": 144
+  }
+ }
+}

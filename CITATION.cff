@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below."
 title: "Code for: Does encoded physical knowledge make remaining-useful-life prediction more reliable on unseen flight classes? A pre-specified stress test on N-CMAPSS"
+doi: 10.5281/zenodo.25420711
 type: software
 license: MIT
 version: "1.0.0"

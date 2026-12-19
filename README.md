@@ -1,5 +1,7 @@
 # Does encoded physical knowledge make remaining-useful-life prediction more reliable on unseen flight classes? A pre-specified stress test on N-CMAPSS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25420711.svg)](https://doi.org/10.5281/zenodo.25420711)
+
 Code, analysis plan, per-run predictions and result tables. Author: Jobin Varghese (Villa College).
 
 Physics knowledge can enter a prognostic model through its structure, its inputs or its training loss, and better generalisation to unseen operating conditions is one of the expected benefits. This study tests that expectation on N-CMAPSS. Ninety-nine engines from nine sub-datasets (DS01–DS07, DS08a, DS08c) were pooled, and each of the three flight classes (short, medium, long) was held out in turn. An in-distribution control with the same number of training engines was scored on the same test engines. Three physics-informed families were compared with four data-driven models under one tuning budget and ten seeds:
